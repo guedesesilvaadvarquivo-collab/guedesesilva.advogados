@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guedes e Silva Advogados | Advocacia Previdenciária</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Raleway', sans-serif;
+        }
+        .title-font {
+            font-family: 'Playfair Display', serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
+        }
+        .btn-whatsapp {
+            background: #25D366;
+            transition: all 0.3s ease;
+        }
+        .btn-whatsapp:hover {
+            background: #128C7E;
+            transform: translateY(-2px);
+        }
+        .mobile-menu {
+            display: none;
+        }
+        .mobile-menu.active {
+            display: flex;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md fixed w-full z-10">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <div class="text-2xl font-bold title-font text-blue-900">Guedes & Silva</div>
+                    <div class="hidden md:block ml-2 text-sm text-blue-800">Advogados Previdenciaristas</div>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-blue-900 hover:text-blue-700">Início</a>
+                    <a href="#about" class="text-blue-900 hover:text-blue-700">Sobre</a>
+                    <a href="#services" class="text-blue-900 hover:text-blue-700">Serviços</a>
+                    <a href="#team" class="text-blue-900 hover:text-blue-700">Advogados</a>
+                    <a href="#contact" class="text-blue-900 hover:text-blue-700">Contato</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="menu-toggle" class="text-blue-900 focus:outline-none">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="mobile-menu flex-col bg-white py-4 px-6 shadow-lg md:hidden">
+            <a href="#home" class="py-2 text-blue-900 hover:text-blue-700">Início</a>
+            <a href="#about" class="py-2 text-blue-900 hover:text-blue-700">Sobre</a>
+            <a href="#services" class="py-2 text-blue-900 hover:text-blue-700">Serviços</a>
+            <a href="#team" class="py-2 text-blue-900 hover:text-blue-700">Advogados</a>
+            <a href="#contact" class="py-2 text-blue-900 hover:text-blue-700">Contato</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient pt-32 pb-20 text-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                    <h1 class="text-4xl md:text-5xl font-bold title-font mb-6">Defesa Especializada em Direito Previdenciário</h1>
+                    <p class="text-xl mb-8">Atuamos com excelência para garantir seus direitos junto ao INSS e Justiça Federal.</p>
+                    <a href="#contact" class="bg-white text-blue-900 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition duration-300 inline-block">Fale Conosco</a>
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <img src="https://placehold.co/640x360/1e3a8a/ffffff?text=Guedes+&+Silva+Advogados" alt="Advogados trabalhando" class="rounded-lg shadow-2xl">
+                </div>
+            </div>
+            <div class="mt-12 text-center">
+                <a href="#contact" class="bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-800 transition duration-300 inline-block">Fale Conosco para Mais Informações</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold title-font text-blue-900 mb-4">Sobre o Escritório</h2>
+                <div class="w-20 h-1 bg-blue-700 mx-auto"></div>
+            </div>
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                    <img src="https://placehold.co/640x360/1e40af/ffffff?text=Escritório" alt="Escritório de advocacia" class="rounded-lg shadow-lg">
+                </div>
+                <div class="md:w-1/2 md:pl-12" data-aos="fade-left">
+                    <h3 class="text-2xl font-bold title-font text-blue-900 mb-4">Excelência em Direito Previdenciário</h3>
+                    <p class="text-gray-700 mb-4">O escritório Guedes & Silva Advogados foi fundado com o propósito de oferecer assessoria jurídica especializada em Direito Previdenciário, atuando tanto na esfera administrativa (INSS) quanto judicial (Justiça Federal).</p>
+                    <p class="text-gray-700 mb-6">Nossa equipe é composta por advogados altamente qualificados, com vasta experiência na área previdenciária, comprometidos em buscar os melhores resultados para nossos clientes.</p>
+                    <div class="flex flex-wrap">
+                        <div class="w-full md:w-1/2 mb-4">
+                            <div class="flex items-center">
+                                <div class="bg-blue-100 p-2 rounded-full mr-3">
+                                    <i data-feather="check-circle" class="text-blue-700"></i>
+                                </div>
+                                <span class="text-gray-700">Atendimento Personalizado</span>
+                            </div>
+                        </div>
+                        <div class="w-full md:w-1/2 mb-4">
+                            <div class="flex items-center">
+                                <div class="bg-blue-100 p-2 rounded-full mr-3">
+                                    <i data-feather="check-circle" class="text-blue-700"></i>
+                                </div>
+                                <span class="text-gray-700">Transparência</span>
+                            </div>
+                        </div>
+                        <div class="w-full md:w-1/2 mb-4">
+                            <div class="flex items-center">
+                                <div class="bg-blue-100 p-2 rounded-full mr-3">
+                                    <i data-feather="check-circle" class="text-blue-700"></i>
+                                </div>
+                                <span class="text-gray-700">Comprometimento</span>
+                            </div>
+                        </div>
+                        <div class="w-full md:w-1/2 mb-4">
+                            <div class="flex items-center">
+                                <div class="bg-blue-100 p-2 rounded-full mr-3">
+                                    <i data-feather="check-circle" class="text-blue-700"></i>
+                                </div>
+                                <span class="text-gray-700">Resultados Efetivos</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold title-font text-blue-900 mb-4">Nossos Serviços</h2>
+                <div class="w-20 h-1 bg-blue-700 mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition duration-300" data-aos="fade-up">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="file-text" class="text-blue-700 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold title-font text-blue-900 mb-3">Aposentadorias</h3>
+                    <ul class="text-gray-700 list-disc pl-5 space-y-1">
+                        <li>Por idade</li>
+                        <li>Por tempo de contribuição</li>
+                        <li>Especial</li>
+                        <li>Da pessoa com deficiência</li>
+                        <li>Híbrida (idade + tempo rural/urbano)</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="heart" class="text-blue-700 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold title-font text-blue-900 mb-3">Benefícios por Incapacidade</h3>
+                    <ul class="text-gray-700 list-disc pl-5 space-y-1">
+                        <li>Auxílio-doença</li>
+                        <li>Aposentadoria por invalidez</li>
+                        <li>Incapacidade por acidente de trabalho</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="wheelchair" class="text-blue-700 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold title-font text-blue-900 mb-3">Benefícios Assistenciais</h3>
+                    <ul class="text-gray-700 list-disc pl-5 space-y-1">
+                        <li>LOAS/BPC para idosos</li>
+                        <li>LOAS/BPC para pessoas com deficiência</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition duration-300" data-aos="fade-up">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="dollar-sign" class="text-blue-700 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold title-font text-blue-900 mb-3">Pensões e Auxílios</h3>
+                    <ul class="text-gray-700 list-disc pl-5 space-y-1">
+                        <li>Pensão por morte</li>
+                        <li>Auxílio-reclusão</li>
+                        <li>Salário-maternidade</li>
+                        <li>Salário-família</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="shield" class="text-blue-700 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold title-font text-blue-900 mb-3">Atuação Administrativa</h3>
+                    <ul class="text-gray-700 list-disc pl-5 space-y-1">
+                        <li>Protocolo e acompanhamento no INSS</li>
+                        <li>Recursos administrativos</li>
+                        <li>Revisão de benefícios concedidos</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="briefcase" class="text-blue-700 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold title-font text-blue-900 mb-3">Atuação Judicial</h3>
+                    <ul class="text-gray-700 list-disc pl-5 space-y-1">
+                        <li>Ações contra o INSS</li>
+                        <li>Mandados de segurança</li>
+                        <li>Revisões judiciais</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition duration-300" data-aos="fade-up">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="clock" class="text-blue-700 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold title-font text-blue-900 mb-3">Serviços Complementares</h3>
+                    <ul class="text-gray-700 list-disc pl-5 space-y-1">
+                        <li>Cálculo previdenciário</li>
+                        <li>Reconhecimento de tempo de contribuição</li>
+                        <li>Conversão de tempo especial</li>
+                        <li>Contribuições em atraso</li>
+                        <li>Orientação para segurados especiais</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold title-font text-blue-900 mb-4">Nossos Advogados</h2>
+                <div class="w-20 h-1 bg-blue-700 mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="flex flex-col md:flex-row items-center bg-gray-50 p-6 rounded-lg shadow-md" data-aos="fade-right">
+                    <div class="md:w-1/3 mb-6 md:mb-0">
+                        <img src="https://placehold.co/400x400/1e3a8a/ffffff?text=Dr.+João+Guedes" alt="Dr. João Guedes" class="w-48 h-48 rounded-full object-cover border-4 border-blue-100">
+                    </div>
+                    <div class="md:w-2/3 md:pl-8 text-center md:text-left">
+                        <h3 class="text-2xl font-bold title-font text-blue-900 mb-2">Dr. João Guedes</h3>
+                        <p class="text-blue-700 mb-4">OAB/SP 123.456</p>
+                        <p class="text-gray-700 mb-4">Especialista em Direito Previdenciário com mais de 15 anos de experiência. Mestre em Direito Social pela USP.</p>
+                        <div class="flex justify-center md:justify-start space-x-4">
+                            <a href="https://wa.me/5511999999999?text=Olá%20Dr.%20João%20Guedes,%20gostaria%20de%20conversar%20sobre%20um%20caso%20de%20direito%20previdenciário" class="btn-whatsapp text-white px-4 py-2 rounded-full flex items-center">
+                                <i data-feather="message-circle" class="mr-2"></i> WhatsApp
+                            </a>
+                            <a href="mailto:joao@guedesesilva.com.br" class="bg-gray-200 text-gray-800 px-4 py-2 rounded-full flex items-center hover:bg-gray-300 transition duration-300">
+                                <i data-feather="mail" class="mr-2"></i> Email
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row items-center bg-gray-50 p-6 rounded-lg shadow-md" data-aos="fade-left">
+                    <div class="md:w-1/3 mb-6 md:mb-0">
+                        <img src="https://placehold.co/400x400/1e40af/ffffff?text=Dra.+Sara+Silva" alt="Dra. Sara Silva" class="w-48 h-48 rounded-full object-cover border-4 border-blue-100">
+                    </div>
+                    <div class="md:w-2/3 md:pl-8 text-center md:text-left">
+                        <h3 class="text-2xl font-bold title-font text-blue-900 mb-2">Dra. Sara Silva</h3>
+                        <p class="text-blue-700 mb-4">OAB/SP 654.321</p>
+                        <p class="text-gray-700 mb-4">Especialista em Benefícios por Incapacidade com vasta experiência em processos judiciais contra o INSS.</p>
+                        <div class="flex justify-center md:justify-start space-x-4">
+                            <a href="https://wa.me/5511888888888?text=Olá%20Dra.%20Sara%20Silva,%20gostaria%20de%20conversar%20sobre%20um%20caso%20de%20direito%20previdenciário" class="btn-whatsapp text-white px-4 py-2 rounded-full flex items-center">
+                                <i data-feather="message-circle" class="mr-2"></i> WhatsApp
+                            </a>
+                            <a href="mailto:sara@guedesesilva.com.br" class="bg-gray-200 text-gray-800 px-4 py-2 rounded-full flex items-center hover:bg-gray-300 transition duration-300">
+                                <i data-feather="mail" class="mr-2"></i> Email
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-blue-900 text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold title-font mb-4">Entre em Contato</h2>
+                <div class="w-20 h-1 bg-white mx-auto"></div>
+            </div>
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                    <h3 class="text-2xl font-bold title-font mb-6">Informações de Contato</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-blue-800 p-2 rounded-full mr-4">
+                                <i data-feather="map-pin"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-1">Endereço</h4>
+                                <p>Av. Paulista, 1000 - Sala 123<br>São Paulo/SP - CEP 01310-100</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-blue-800 p-2 rounded-full mr-4">
+                                <i data-feather="phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-1">Telefone</h4>
+                                <p>(11) 9999-9999</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-blue-800 p-2 rounded-full mr-4">
+                                <i data-feather="mail"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-1">Email</h4>
+                                <p>contato@guedesesilva.com.br</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-blue-800 p-2 rounded-full mr-4">
+                                <i data-feather="clock"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-1">Horário de Atendimento</h4>
+                                <p>Segunda a Sexta: 9h às 18h<br>Sábado: 9h às 12h (com agendamento)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 md:pl-12" data-aos="fade-left">
+                    <h3 class="text-2xl font-bold title-font mb-6">Envie uma Mensagem</h3>
+                    <form id="contact-form" class="space-y-4">
+                        <div>
+                            <label for="name" class="block mb-1">Nome Completo</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 rounded bg-blue-800 border border-blue-700 focus:outline-none focus:ring-2 focus:ring-white" required>
+                        </div>
+                        <div>
+                            <label for="email" class="block mb-1">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 rounded bg-blue-800 border border-blue-700 focus:outline-none focus:ring-2 focus:ring-white" required>
+                        </div>
+                        <div>
+                            <label for="phone" class="block mb-1">Telefone</label>
+                            <input type="tel" id="phone" class="w-full px-4 py-2 rounded bg-blue-800 border border-blue-700 focus:outline-none focus:ring-2 focus:ring-white" required>
+                        </div>
+                        <div>
+                            <label for="subject" class="block mb-1">Assunto</label>
+                            <select id="subject" class="w-full px-4 py-2 rounded bg-blue-800 border border-blue-700 focus:outline-none focus:ring-2 focus:ring-white" required>
+                                <option value="">Selecione um assunto</option>
+                                <option value="aposentadoria">Aposentadoria</option>
+                                <option value="auxilio-doenca">Auxílio-Doença</option>
+                                <option value="bpc">BPC/LOAS</option>
+                                <option value="revisao">Revisão de Benefício</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="message" class="block mb-1">Mensagem</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 rounded bg-blue-800 border border-blue-700 focus:outline-none focus:ring-2 focus:ring-white" required></textarea>
+                        </div>
+                        <button type="submit" class="bg-white text-blue-900 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition duration-300">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-950 text-white py-8">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="text-2xl font-bold title-font mb-2">Guedes & Silva</div>
+                    <p class="text-blue-300">Advogados Previdenciaristas</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="https://facebook.com" class="text-blue-300 hover:text-white transition duration-300">
+                        <i data-feather="facebook"></i>
+                    </a>
+                    <a href="https://instagram.com" class="text-blue-300 hover:text-white transition duration-300">
+                        <i data-feather="instagram"></i>
+                    </a>
+                    <a href="https://linkedin.com" class="text-blue-300 hover:text-white transition duration-300">
+                        <i data-feather="linkedin"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="border-t border-blue-800 mt-8 pt-8 text-center text-blue-300">
+                <p>&copy; 2023 Guedes & Silva Advogados. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <a href="https://wa.me/5511999999999?text=Olá,%20gostaria%20de%20conversar%20sobre%20um%20caso%20de%20direito%20previdenciário" class="btn-whatsapp text-white p-4 rounded-full shadow-lg flex items-center justify-center">
+            <i data-feather="message-circle" class="w-6 h-6"></i>
+        </a>
+    </div>
+
+    <script>
+        // Inicializa as animações
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        // Inicializa os ícones
+        feather.replace();
+
+        // Menu mobile toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('active');
+        });
+
+        // Fechar menu ao clicar em um link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', function() {
+                document.getElementById('mobile-menu').classList.remove('active');
+            });
+        });
+
+        // Form submission (simulação)
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Obrigado por entrar em contato! Em breve retornaremos sua mensagem.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
